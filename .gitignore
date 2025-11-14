@@ -1,0 +1,33 @@
+# --- Environment/Python Virtual Environments ---
+.venv/
+venv/
+env/
+# IDE specific
+.vscode/
+
+venv_310/
+__pycache__/
+
+# --- Compiled Python Files ---
+*.pyc
+__pycache__/
+
+# --- Operating System & IDE Files ---
+.DS_Store
+Thumbs.db
+
+# --- Deep Learning Artifacts (MUST BE IGNORED) ---
+# DO NOT commit large model files. They should be stored in cloud/LFS.
+/models/*.h5
+/models/*.pt
+/models/*.pth
+/models/*.ckpt
+/models/*.onnx
+
+# --- Streamlit/TensorFlow/PyTorch Logs and Cache ---
+# Local Streamlit config files
+.streamlit/
+# Training and execution logs
+runs/                        # Default Ultralytics run folder
+logs/
+tensorboard_logs/

@@ -1,0 +1,11 @@
+# Absolute paths to train/val images (adjust if needed)
+train: C:\DDS_Project\data\detection_data\train\images
+val: C:\DDS_Project\data\detection_data\val\images
+
+# --- Classes ---
+nc: 2
+
+# class names
+names:
+  0: eyes_opened
+  1: eyes_closed

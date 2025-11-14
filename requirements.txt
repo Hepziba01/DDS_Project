@@ -1,0 +1,27 @@
+# --- Core Web App and Utilities (Standardized) ---
+streamlit>=1.33.0
+pandas==2.2.2          # Slightly newer patch release
+numpy==1.26.4
+scikit-learn==1.4.2    # Maintain fixed version
+matplotlib==3.8.3
+seaborn==0.13.2
+requests==2.31.0
+Pillow>=10.3.0
+
+# --- Computer Vision ---
+opencv-python==4.9.0.80
+
+# --- Deep Learning Frameworks (Version Check Highly Recommended) ---
+# NOTE: The versions below are standard but will cause issues if your Python/CUDA is unique.
+
+# TensorFlow/Keras (Used for Modified CNN)
+tensorflow==2.15.0     # Downgraded slightly for better Windows stability
+# tensorflow==2.16.1
+
+# PyTorch/Ultralytics (Used for YOLO, DETR, DINOv3)
+# We MUST remove the explicit CUDA tag (+cu121) here.
+torch==2.2.2
+torchvision==0.17.2
+ultralytics==8.1.0 
+timm==0.9.16
+transformers==4.39.3
